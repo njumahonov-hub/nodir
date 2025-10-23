@@ -1,0 +1,35 @@
+.container{
+    display: flex;
+    align-items:center ;
+    justify-content: space-between;
+    flex-direction: column;
+    margin-top: 100px;
+}
+.h1{
+    font-size: 50px;
+}
+.havo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.harorat{
+    padding-top: 10px;
+    width: 100px;
+  
+}
+.yomgirdiv{
+    display: flex;
+    gap: 15px;
+    
+}
+.zaldiv{
+    display: flex;
+    gap: 15px;
+}
+.yomgir{
+    width: 20px;
+}
+.zal{
+    width: 20px;
+}
